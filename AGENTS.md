@@ -11,13 +11,13 @@
 - Design git 尚未建立
 - Impl git 尚未建立
 - 本 repo 是目前唯一 Module 層
-- 配對以 `product-scope` 的註冊表為準
+- 依公司 `company-impact` 核對模組配對，來源為 `~/Doc/ai-company/company_control/data/products/products_registry.md`。
 
 ---
 
 ## 當前內容
 
-- Logic 層已有載具物理引擎規格
+- Logic 層的[載具物理引擎](no3_logics/no1_vehicle_physics_engine.md)列出擬議條件。實測結論須有對應版本與測試證據。
 - Model 層目前待補
 - View 層目前待補
 
